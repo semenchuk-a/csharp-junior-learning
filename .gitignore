@@ -1,0 +1,30 @@
+# Build results
+bin/
+obj/
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.sln
+
+# Secrets (никогда не коммить!)
+appsettings.Development.json
+*.pfx
+*.pem
+
+# Environment
+*.env
+.env
+
+# Plan (не для GitHub)
+plan/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test results
+TestResult.xml
+
+git --version
